@@ -313,7 +313,7 @@ function About() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-5 text-slate-400 leading-relaxed">
               <p>
-                I'm a final-year B.Tech student from <span className="text-cyan-400">NIT Patna</span> in Electronics & Communication Engineering with a strong passion for building robust software systems.
+                I'm B.Tech graduate from <span className="text-cyan-400">NIT Patna</span> in Electronics & Communication Engineering with a strong passion for building robust software systems.
               </p>
               <p>
                 My experience spans designing <span className="text-emerald-400">scalable backend architectures</span> at Stashfin and building <span className="text-emerald-400">performant frontend interfaces</span> at VFin. I love the full picture — from system design to UI polish.
