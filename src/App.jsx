@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import './App.css'
+import profile from "./assets/profile.jpg"
 
 const NAV_LINKS = ['About', 'Skills', 'Experience', 'Projects', 'Stats', 'Contact']
 
@@ -194,71 +195,110 @@ function Navbar() {
 
 function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-6">
+
+      {/* Background Glow */}
       <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-emerald-500/8 rounded-full blur-3xl" />
 
-      <div className="relative z-10 text-center px-6 md:px-8 max-w-screen-xl mx-auto">
-        <div className="inline-flex items-center gap-2 bg-slate-800/60 border border-slate-700 rounded-full px-4 py-1.5 mb-8 backdrop-blur">
-          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-xs font-mono text-slate-400">Available for opportunities</span>
-        </div>
+      <div className="relative z-10 max-w-7xl w-full mx-auto">
 
-        <h1 className="text-5xl md:text-7xl font-bold text-white leading-none tracking-tight mb-4">
-          Girdhari<br />
-          <span className="bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent">Lal</span>
-        </h1>
+        {/* Main Layout */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-16">
 
-        <p className="text-lg md:text-xl text-slate-400 font-mono mt-6 mb-4">
-          Software Development Engineer
-        </p>
-        <p className="text-slate-500 max-w-2xl mx-auto text-sm leading-relaxed mb-10">
-          Building scalable backend systems & performant frontend experiences. NIT Patna · TypeScript · Node.js · React.js
-        </p>
+          {/* LEFT SIDE IMAGE */}
+          <div className="flex justify-center md:w-1/2">
+            <div className="relative group">
 
-        <div className="flex flex-wrap items-center justify-center gap-4">
-          <a
-            href="mailto:girdharigodara007@gmail.com"
-            className="px-6 py-3 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-all duration-200 hover:scale-105"
-          >
-            Get In Touch
-          </a>
-          <a
-            href="https://github.com/girdhari007/"
-            target="_blank"
-            rel="noreferrer"
-            className="px-6 py-3 rounded-lg border border-slate-700 text-slate-300 hover:border-cyan-500 hover:text-cyan-400 font-semibold text-sm transition-all duration-200"
-          >
-            GitHub ↗
-          </a>
-          <a
-            href="https://www.linkedin.com/in/girdhari-godara-96763b250/"
-            target="_blank"
-            rel="noreferrer"
-            className="px-6 py-3 rounded-lg border border-slate-700 text-slate-300 hover:border-emerald-500 hover:text-emerald-400 font-semibold text-sm transition-all duration-200"
-          >
-            LinkedIn ↗
-          </a>
-        </div>
+              {/* Glow */}
+              <div className="absolute inset-0 bg-gradient-to-r from-cyan-400 to-emerald-400 rounded-full blur-2xl opacity-60 group-hover:opacity-100 transition duration-300" />
 
-        <div className="mt-16 flex justify-center gap-12 text-center">
-          {[
-            ['700+', 'DSA Problems'],
-            ['2+', 'Work Experiences'],
-            ['722nd', 'CodeChef Global'],
-          ].map(([value, label]) => (
-            <div key={label}>
-              <div className="text-2xl font-bold text-cyan-400 font-mono">{value}</div>
-              <div className="text-xs text-slate-500 mt-1">{label}</div>
+              <img
+                src={profile}
+                alt="Girdhari Lal"
+                className="relative w-64 h-64 md:w-80 md:h-80 rounded-full object-cover object-[center_35%] border-4 border-slate-800 shadow-2xl hover:scale-105 transition duration-300"
+              />
             </div>
-          ))}
-        </div>
-      </div>
+          </div>
 
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-        <svg className="w-5 h-5 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-        </svg>
+          {/* RIGHT SIDE CONTENT */}
+          <div className="text-center md:text-left md:w-1/2">
+
+            {/* Badge */}
+            <div className="inline-flex items-center gap-2 bg-slate-800/60 border border-slate-700 rounded-full px-4 py-1.5 mb-8 backdrop-blur">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="text-xs font-mono text-slate-400">
+                Available for opportunities
+              </span>
+            </div>
+
+            {/* Name */}
+            <h1 className="text-5xl md:text-7xl font-bold text-white leading-none tracking-tight mb-4">
+              Girdhari <br />
+              <span className="bg-gradient-to-r from-cyan-400 to-emerald-400 bg-clip-text text-transparent">
+                Godara
+              </span>
+            </h1>
+
+            {/* Role */}
+            <p className="text-lg md:text-xl text-slate-400 font-mono mt-6 mb-4">
+              Software Development Engineer
+            </p>
+
+            {/* Description */}
+            <p className="text-slate-500 text-sm leading-relaxed mb-10 max-w-xl">
+              Building scalable backend systems & performant frontend experiences.
+              NIT Patna · TypeScript · Node.js · React.js
+            </p>
+
+            {/* Buttons */}
+            <div className="flex flex-wrap gap-4 justify-center md:justify-start">
+              <a
+                href="mailto:girdharigodara007@gmail.com"
+                className="px-6 py-3 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition-all duration-200 hover:scale-105"
+              >
+                Get In Touch
+              </a>
+
+              <a
+                href="https://github.com/girdhari007/"
+                target="_blank"
+                rel="noreferrer"
+                className="px-6 py-3 rounded-lg border border-slate-700 text-slate-300 hover:border-cyan-500 hover:text-cyan-400 font-semibold text-sm transition-all duration-200"
+              >
+                GitHub ↗
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/girdhari-godara-96763b250/"
+                target="_blank"
+                rel="noreferrer"
+                className="px-6 py-3 rounded-lg border border-slate-700 text-slate-300 hover:border-emerald-500 hover:text-emerald-400 font-semibold text-sm transition-all duration-200"
+              >
+                LinkedIn ↗
+              </a>
+            </div>
+
+            {/* Stats */}
+            <div className="mt-14 flex gap-10 justify-center md:justify-start">
+              {[
+                ['700+', 'DSA Problems'],
+                ['2+', 'Work Experiences'],
+                ['722nd', 'CodeChef Global'],
+              ].map(([value, label]) => (
+                <div key={label}>
+                  <div className="text-2xl font-bold text-cyan-400 font-mono">
+                    {value}
+                  </div>
+                  <div className="text-xs text-slate-500 mt-1">
+                    {label}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+          </div>
+        </div>
       </div>
     </section>
   )
